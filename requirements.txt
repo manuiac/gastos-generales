@@ -1,0 +1,6 @@
+Flask==3.0.3
+
+# Solo necesarios si usas la versión Streamlit (streamlit_app.py)
+streamlit==1.58.0
+pandas
+plotly
